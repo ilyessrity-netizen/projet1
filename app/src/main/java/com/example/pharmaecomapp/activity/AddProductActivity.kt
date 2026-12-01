@@ -14,7 +14,7 @@ class AddProductActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_ctrl1)
-            val id = 99
+            val id = 9
         val nom = "produit1"
         val intent = Intent(this, AddProductActivity::class.java)
         intent.putExtra("id", id)
