@@ -1,5 +1,6 @@
 package com.example.pharmaecomapp.activity
 
+import android.R.attr.id
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
@@ -9,9 +10,15 @@ import com.example.pharmaecomapp.R
 
 class AddProductActivity : AppCompatActivity() {
 
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_add_product)
+        setContentView(R.layout.activity_ctrl1)
+            val id = 9
+        val nom = "produit1"
+        val intent = Intent(this, AddProductActivity::class.java)
+        intent.putExtra("id", id)
+        intent.putExtra("nom", nom)
 
         val image = findViewById<ImageButton>(R.id.imageButton2)
         val cancel = findViewById<Button>(R.id.button2)
@@ -31,6 +38,7 @@ class AddProductActivity : AppCompatActivity() {
             startActivity(Intent(this, HomeActivity::class.java))
         }
     }
+
 
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)

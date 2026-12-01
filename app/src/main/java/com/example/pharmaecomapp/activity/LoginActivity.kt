@@ -14,6 +14,9 @@ import androidx.appcompat.app.AppCompatActivity
 
 class LoginActivity : AppCompatActivity() {
 
+  var id1 = intent.getIntExtra("id",0)
+  var nom1=intent.getIntExtra(  "nom", 0)
+
     // Using View Binding
     private lateinit var binding: ActivityLoginBinding
 

@@ -33,13 +33,9 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".activity.add_product"
-            android:exported="false"
-            android:theme="@style/Theme.Material3.Light.NoActionBar"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
             android:name=".activity.AddProductActivity"
-            android:exported="false"
+            android:exported="true"
+            android:theme="@style/Theme.Material3.Light.NoActionBar"
             android:windowSoftInputMode="adjustResize" />
     </application>
 
